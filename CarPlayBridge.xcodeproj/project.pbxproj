@@ -1,0 +1,555 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000000000000000000026 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000016 /* App.swift */; };
+		AA0000000000000000000027 /* BridgeController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000017 /* BridgeController.swift */; };
+		AA000000000000000000002B /* FrameConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001B /* FrameConverter.swift */; };
+		AA000000000000000000002C /* TestPatternSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001C /* TestPatternSource.swift */; };
+		AA000000000000000000002D /* MySpinWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001D /* MySpinWire.swift */; };
+		AA000000000000000000002E /* MySpinSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001E /* MySpinSession.swift */; };
+		AA000000000000000000002F /* DashDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001F /* DashDiscovery.swift */; };
+		AA0000000000000000000030 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000020 /* RootView.swift */; };
+		BB0000000000000000000007 /* BridgeShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000015 /* BridgeShared.swift */; };
+		BB0000000000000000000008 /* BroadcastPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000019 /* BroadcastPickerView.swift */; };
+		BB0000000000000000000009 /* BroadcastExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000011 /* BroadcastExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BB0000000000000000000001 /* SampleHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000012 /* SampleHandler.swift */; };
+		BB0000000000000000000002 /* MirrorPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000013 /* MirrorPipeline.swift */; };
+		BB0000000000000000000003 /* ScreenFrameEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000014 /* ScreenFrameEncoder.swift */; };
+		BB0000000000000000000004 /* BridgeShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000015 /* BridgeShared.swift */; };
+		BB0000000000000000000005 /* MySpinSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001E /* MySpinSession.swift */; };
+		BB0000000000000000000006 /* MySpinWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001D /* MySpinWire.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BB0000000000000000000062 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB0000000000000000000031;
+			remoteInfo = BroadcastExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BB0000000000000000000044 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BB0000000000000000000009 /* BroadcastExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		AA0000000000000000000005 /* CarPlayBridge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CarPlayBridge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000016 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		AA0000000000000000000017 /* BridgeController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BridgeController.swift; sourceTree = "<group>"; };
+		AA000000000000000000001B /* FrameConverter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameConverter.swift; sourceTree = "<group>"; };
+		AA000000000000000000001C /* TestPatternSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestPatternSource.swift; sourceTree = "<group>"; };
+		AA000000000000000000001D /* MySpinWire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MySpinWire.swift; sourceTree = "<group>"; };
+		AA000000000000000000001E /* MySpinSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MySpinSession.swift; sourceTree = "<group>"; };
+		AA000000000000000000001F /* DashDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashDiscovery.swift; sourceTree = "<group>"; };
+		AA0000000000000000000020 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000021 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000000000000000000011 /* BroadcastExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BroadcastExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000000000000000000012 /* SampleHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleHandler.swift; sourceTree = "<group>"; };
+		BB0000000000000000000013 /* MirrorPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MirrorPipeline.swift; sourceTree = "<group>"; };
+		BB0000000000000000000014 /* ScreenFrameEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenFrameEncoder.swift; sourceTree = "<group>"; };
+		BB0000000000000000000015 /* BridgeShared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BridgeShared.swift; sourceTree = "<group>"; };
+		BB0000000000000000000016 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000000000000000000017 /* BroadcastExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BroadcastExtension.entitlements; sourceTree = "<group>"; };
+		BB0000000000000000000018 /* CarPlayBridge.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CarPlayBridge.entitlements; sourceTree = "<group>"; };
+		BB0000000000000000000019 /* BroadcastPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BroadcastPickerView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA0000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB0000000000000000000042 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000000F /* CarPlayBridge */,
+				BB0000000000000000000022 /* BroadcastExtension */,
+				AA0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000005 /* CarPlayBridge.app */,
+				BB0000000000000000000011 /* BroadcastExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000000F /* CarPlayBridge */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000016 /* App.swift */,
+				AA0000000000000000000010 /* Bridge */,
+				BB0000000000000000000021 /* Shared */,
+				AA0000000000000000000011 /* Stream */,
+				AA0000000000000000000012 /* FrameSource */,
+				AA0000000000000000000013 /* MySpin */,
+				AA0000000000000000000014 /* Network */,
+				AA0000000000000000000015 /* Views */,
+				AA0000000000000000000021 /* Info.plist */,
+				BB0000000000000000000018 /* CarPlayBridge.entitlements */,
+			);
+			path = CarPlayBridge;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000010 /* Bridge */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000017 /* BridgeController.swift */,
+			);
+			path = Bridge;
+			sourceTree = "<group>";
+		};
+		BB0000000000000000000021 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000015 /* BridgeShared.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000011 /* Stream */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000001B /* FrameConverter.swift */,
+			);
+			path = Stream;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000012 /* FrameSource */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000001C /* TestPatternSource.swift */,
+			);
+			path = FrameSource;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000013 /* MySpin */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000001D /* MySpinWire.swift */,
+				AA000000000000000000001E /* MySpinSession.swift */,
+			);
+			path = MySpin;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000014 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000001F /* DashDiscovery.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000015 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000020 /* RootView.swift */,
+				BB0000000000000000000019 /* BroadcastPickerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BB0000000000000000000022 /* BroadcastExtension */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000012 /* SampleHandler.swift */,
+				BB0000000000000000000013 /* MirrorPipeline.swift */,
+				BB0000000000000000000014 /* ScreenFrameEncoder.swift */,
+				BB0000000000000000000016 /* Info.plist */,
+				BB0000000000000000000017 /* BroadcastExtension.entitlements */,
+			);
+			path = BroadcastExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA0000000000000000000004 /* CarPlayBridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000000000000000000000A /* Build configuration list for PBXNativeTarget "CarPlayBridge" */;
+			buildPhases = (
+				AA0000000000000000000006 /* Sources */,
+				AA0000000000000000000007 /* Frameworks */,
+				AA0000000000000000000008 /* Resources */,
+				BB0000000000000000000044 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BB0000000000000000000061 /* PBXTargetDependency */,
+			);
+			name = CarPlayBridge;
+			productName = CarPlayBridge;
+			productReference = AA0000000000000000000005 /* CarPlayBridge.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BB0000000000000000000031 /* BroadcastExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB0000000000000000000051 /* Build configuration list for PBXNativeTarget "BroadcastExtension" */;
+			buildPhases = (
+				BB0000000000000000000041 /* Sources */,
+				BB0000000000000000000042 /* Frameworks */,
+				BB0000000000000000000043 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BroadcastExtension;
+			productName = BroadcastExtension;
+			productReference = BB0000000000000000000011 /* BroadcastExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					AA0000000000000000000004 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					BB0000000000000000000031 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+				};
+			};
+			buildConfigurationList = AA0000000000000000000009 /* Build configuration list for PBXProject "CarPlayBridge" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = AA0000000000000000000002;
+			productRefGroup = AA0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0000000000000000000004 /* CarPlayBridge */,
+				BB0000000000000000000031 /* BroadcastExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA0000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB0000000000000000000043 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA0000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000026 /* App.swift in Sources */,
+				AA0000000000000000000027 /* BridgeController.swift in Sources */,
+				AA000000000000000000002B /* FrameConverter.swift in Sources */,
+				AA000000000000000000002C /* TestPatternSource.swift in Sources */,
+				AA000000000000000000002D /* MySpinWire.swift in Sources */,
+				AA000000000000000000002E /* MySpinSession.swift in Sources */,
+				AA000000000000000000002F /* DashDiscovery.swift in Sources */,
+				AA0000000000000000000030 /* RootView.swift in Sources */,
+				BB0000000000000000000007 /* BridgeShared.swift in Sources */,
+				BB0000000000000000000008 /* BroadcastPickerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB0000000000000000000041 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB0000000000000000000001 /* SampleHandler.swift in Sources */,
+				BB0000000000000000000002 /* MirrorPipeline.swift in Sources */,
+				BB0000000000000000000003 /* ScreenFrameEncoder.swift in Sources */,
+				BB0000000000000000000004 /* BridgeShared.swift in Sources */,
+				BB0000000000000000000005 /* MySpinSession.swift in Sources */,
+				BB0000000000000000000006 /* MySpinWire.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BB0000000000000000000061 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BB0000000000000000000031 /* BroadcastExtension */;
+			targetProxy = BB0000000000000000000062 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AA000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = CarPlayBridge/CarPlayBridge.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CZ6X3845L5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CarPlayBridge/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CarPlayBridge;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.7;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = CarPlayBridge/CarPlayBridge.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CZ6X3845L5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CarPlayBridge/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CarPlayBridge;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.7;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BB0000000000000000000052 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BroadcastExtension/BroadcastExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CZ6X3845L5;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BroadcastExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CarPlayBridge.Broadcast;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.7;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BB0000000000000000000053 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BroadcastExtension/BroadcastExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CZ6X3845L5;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BroadcastExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CarPlayBridge.Broadcast;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.7;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA0000000000000000000009 /* Build configuration list for PBXProject "CarPlayBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000000B /* Debug */,
+				AA000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000000000000000000000A /* Build configuration list for PBXNativeTarget "CarPlayBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000000D /* Debug */,
+				AA000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB0000000000000000000051 /* Build configuration list for PBXNativeTarget "BroadcastExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB0000000000000000000052 /* Debug */,
+				BB0000000000000000000053 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000000000000000000001 /* Project object */;
+}
