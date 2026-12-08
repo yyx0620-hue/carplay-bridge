@@ -7,10 +7,12 @@
 
 > 为什么不用 CarPlay：高德 CarPlay 端只有汽车导航，选不到摩托车（2026-12-08 核实，
 > 百度同样没有）。走 CarPlay 就等于放弃避高架、避禁摩、不上高速——那正是骑车最需要的。
-> 详见 `../DucatiMirror/docs/CARPLAY-FEASIBILITY.md` 顶部的更正框。
+> 这个误会源自 2018 年高德 v8.80 的新闻标题「升级 CarPlay 上线摩托车导航功能」：
+> 那次 CarPlay 更新的是语音输入、光柱图、黑夜模式等，摩托车导航是**手机端**首批 39 城
+> 上线的功能，两件事被转载时混在了一起。
 
-> 与 `DucatiMirror` 是**两个独立工程**，互不引用。那边是自研高德 SDK 导航版（可交互、
-> 可上车机按键），原样保留作回退；本项目只做"屏幕转投"，改动小、追新快。
+> 与另一个自研高德 SDK 导航版（`DucatiMirror`，可交互、支持车机按键）是**两个独立工程**，
+> 互不引用。本项目只做"屏幕转投"，改动小、追新快；那个工程未包含在本仓库内。
 
 ---
 
@@ -152,4 +154,20 @@ CarPlayBridge/
 | 配置项 / 共享状态结构 | `CarPlayBridge/Shared/BridgeShared.swift`（两个 target 都编译） |
 | UI、按钮、统计项 | `CarPlayBridge/Views/RootView.swift` |
 | 主 App 轮询与状态映射 | `CarPlayBridge/Bridge/BridgeController.swift` |
-| mySPIN 协议 | `CarPlayBridge/MySpin/`（**别动**；要改先看 `DucatiMirror/docs/PROTOCOL-DUCATI.md`） |
+| mySPIN 协议 | `CarPlayBridge/MySpin/`（**别动**；线格式说明已内联在源码注释里） |
+
+---
+
+## 许可证
+
+[MIT License](LICENSE)。
+
+第三方与合规说明：
+
+- 本仓库**不含任何第三方二进制**：不链接、不分发高德 SDK、CarPlay 组件或 CarWithin 的 IPA。
+  运行时画面来自使用者自己手机上已安装的高德地图 App。
+- `CarPlayBridge/MySpin/` 的协议实现来自对自有车机的抓包分析，仅用于与该车机通信。
+- `Legacy/` 是早期对 CarWithin（xmz28/CarWithin，AGPL-3.0）接收端 WebSocket 帧格式的
+  逆向分析代码，**不参与编译**，也不包含该项目的任何源码或二进制产物。
+- mySPIN、Ducati、CarPlay、高德地图等名称归各自权利人所有。本项目与上述各方无隶属、
+  授权或背书关系，仅供个人研究与自用。
